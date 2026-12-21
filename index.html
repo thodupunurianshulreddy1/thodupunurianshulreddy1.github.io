@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anshul Reddy Thodupunuri</title>
+<meta name="description" content="Anshul Reddy Thodupunuri, data engineer in Paris. Projects in Python, SQL, dbt, BigQuery and Spark.">
+<meta name="claude:search" content="A personal portfolio website for a data engineer. An illustrated character holds a laptop above a short introduction, then a dark screening room where clicking a vintage slide projector shows one project at a time, ending with a contact line. Also known as a developer portfolio, personal homepage or about-me site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101014);--ink:light-dark(#16161a,#ecebef);--soft:light-dark(#6b6b75,#9d9ca8);--line:light-dark(#e6e5ea,#2a2a33);--chip:light-dark(#f1f0f4,#1d1d24);--acc:#2f5bff;--room:#15121b;--room2:#211b2a;--beam:#fff3d6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+em.s{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:1.15em;font-weight:400}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:1px 10px;font:14px/1.6 "JetBrains Mono",monospace;vertical-align:2px;white-space:nowrap}
+.ic{display:inline-block;width:1.1em;height:1.1em;vertical-align:-3px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px max(5vw,16px)}
+nav b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:24px}
+nav div{display:flex;gap:20px;font-size:15px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--ink)}
+.hero{display:grid;place-items:center;padding-top:8px}
+.hero svg{width:min(420px,78vw);height:auto;display:block}
+.hero p{margin:6px 0 0;color:var(--soft);font-size:14px}
+</style>
+<nav><b>anshul</b><div><a href="#about">about</a><a href="#work">work</a><a href="#contact">contact</a></div></nav>
+
+<section class="hero band" aria-label="Illustration of Anshul holding a laptop">
+<svg viewBox="0 0 420 440" role="img" aria-label="An illustrated young man in a cap and dark t-shirt holding an open laptop showing a data pipeline">
+  <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c98d64"/><stop offset="1" stop-color="#a86c47"/></linearGradient>
+    <linearGradient id="tee" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26262e"/><stop offset="1" stop-color="#14141a"/></linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5bff"/><stop offset="1" stop-color="#1d3bc4"/></linearGradient>
+    <linearGradient id="lap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e8ee"/><stop offset="1" stop-color="#c8c7d0"/></linearGradient>
+  </defs>
+  <ellipse cx="210" cy="428" rx="150" ry="10" fill="currentColor" opacity=".08"/>
+  <!-- body -->
+  <path d="M70 440 C74 360 112 312 168 300 L252 300 C308 312 346 360 350 440 Z" fill="url(#tee)"/>
+  <path d="M252 300 C308 312 346 360 350 440 L300 440 C300 380 286 336 252 300Z" fill="#000" opacity=".18"/>
+  <!-- neck -->
+  <path d="M184 262 L236 262 L240 304 C222 318 198 318 180 304 Z" fill="url(#sk)"/>
+  <path d="M184 280 C200 292 222 292 238 280 L238 296 C220 304 200 304 182 296Z" fill="#000" opacity=".14"/>
+  <!-- head -->
+  <ellipse cx="210" cy="190" rx="66" ry="80" fill="url(#sk)"/>
+  <ellipse cx="144" cy="198" rx="11" ry="17" fill="#b77a52"/><ellipse cx="276" cy="198" rx="11" ry="17" fill="#a86c47"/>
+  <path d="M244 130 C276 150 280 210 262 250 C250 262 236 268 222 270 C254 240 262 186 244 130Z" fill="#000" opacity=".1"/>
+  <!-- hair -->
+  <path d="M146 168 C140 130 160 104 196 100 L246 104 C272 116 280 140 274 170 C266 150 254 142 236 140 L170 142 C158 146 150 156 146 168Z" fill="#17120f"/>
+  <path d="M146 168 C146 186 150 196 152 204 L156 170Z M274 170 C274 186 270 196 268 204 L264 170Z" fill="#17120f"/>
+  <!-- cap -->
+  <path d="M138 140 C140 94 176 70 212 70 C250 70 282 94 284 140 C250 128 174 128 138 140Z" fill="url(#cap)"/>
+  <path d="M138 140 C176 128 248 128 284 140 C292 142 312 146 318 154 C302 158 270 150 240 148 L160 148 C150 148 142 146 138 140Z" fill="#1a33a8"/>
+  <path d="M212 72 L212 128" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="212" cy="72" r="5" fill="#1a33a8"/>
+  <text x="196" y="112" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#fff" opacity=".9">ART</text>
+  <!-- face -->
+  <path d="M176 186 Q186 180 196 186" stroke="#17120f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M224 186 Q234 180 244 186" stroke="#17120f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="186" cy="202" rx="6" ry="7.5" fill="#17120f"/><ellipse cx="234" cy="202" rx="6" ry="7.5" fill="#17120f"/>
+  <circle cx="188" cy="199" r="2" fill="#fff"/><circle cx="236" cy="199" r="2" fill="#fff"/>
+  <path d="M208 208 Q204 224 210 228" stroke="#8f5a39" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M196 240 Q210 250 224 240" stroke="#6e3f27" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- earbuds wire -->
+  <path d="M146 214 C150 270 170 300 176 330" stroke="#f1f1f4" stroke-width="2.5" fill="none"/>
+  <path d="M274 214 C270 270 250 300 244 330" stroke="#f1f1f4" stroke-width="2.5" fill="none"/>
+  <!-- arms -->
+  <path d="M96 440 C100 392 118 362 140 352 L168 372 C150 390 138 414 136 440Z" fill="#1d1d24"/>
+  <path d="M324 440 C320 392 302 362 280 352 L252 372 C270 390 282 414 284 440Z" fill="#111116"/>
+  <!-- laptop -->
+  <path d="M120 330 L300 330 L292 410 L128 410 Z" fill="url(#lap)"/>
+  <path d="M128 410 L292 410 L300 420 L120 420Z" fill="#a9a8b2"/>
+  <rect x="134" y="340" width="152" height="62" rx="4" fill="#0f1220"/>
+  <g font-family="JetBrains Mono,monospace" font-size="8" fill="#9fb4ff">
+    <rect x="144" y="352" width="34" height="16" rx="3" fill="#2f5bff"/><text x="149" y="363" fill="#fff">ingest</text>
+    <path d="M178 360 H192" stroke="#9fb4ff"/><rect x="192" y="352" width="34" height="16" rx="3" fill="#24306b"/><text x="201" y="363">dbt</text>
+    <path d="M226 360 H240" stroke="#9fb4ff"/><rect x="240" y="352" width="36" height="16" rx="3" fill="#24306b"/><text x="246" y="363">marts</text>
+    <text x="144" y="388" fill="#57d38c">✓ 33 tests passed</text>
+  </g>
+  <!-- hands -->
+  <ellipse cx="132" cy="400" rx="16" ry="12" fill="url(#sk)"/><ellipse cx="288" cy="400" rx="16" ry="12" fill="#a86c47"/>
+</svg>
+
+</section>
+
+<style>
+#about .wrap{max-width:760px}
+#about p.intro{font-size:clamp(20px,2.6vw,28px);line-height:1.6;margin:0;letter-spacing:-.01em}
+#about .w{opacity:.12;transition:opacity .5s ease}
+#about .w.on{opacity:1}
+</style>
+<section id="about" class="band"><div class="wrap">
+<p class="intro" id="intro">hi, i'm <span class="chip"><svg class="ic" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#2f5bff"/><text x="8" y="11.5" text-anchor="middle" font-size="9" font-family="Inter" font-weight="600" fill="#fff">A</text></svg>anshul</span>, a <em class="s">data engineer</em> in paris who builds pipelines people can trust. i'm finishing an M.Sc. in <span class="chip">software engineering</span> at ISEP, i automated ETL as a data intern in hyderabad, and lately i've built a <em class="s">live</em> bike-share pipeline on <span class="chip">BigQuery + dbt</span> and fifty years of french weather on <span class="chip">Spark</span>. i like data that arrives on time, is <em class="s">tested</em>, and means the same thing in every report. looking for a data engineering internship from january 2027.</p>
+</div></section>
+
+<style>
+#work{background:var(--room);color:#ecebef;position:relative;overflow:hidden}
+#work .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(16px,3vw,40px);align-items:end}
+#work h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(34px,4.5vw,52px);line-height:1.05;margin:0 0 6px}
+.meta .n{color:#9d9ca8;font-size:14px;margin:0 0 18px}
+.meta .t{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0}
+.meta .d{color:#c9c7d2;margin:8px 0 12px;font-size:15px}
+.meta .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.meta .tags span{font:13px/1.6 "JetBrains Mono",monospace;border:1px solid #3a3446;border-radius:999px;padding:1px 9px;color:#d8d6e0}
+.meta a.gh{font-size:14px;color:#9fb4ff}
+.stage{position:relative;padding-bottom:clamp(90px,12vw,140px)}
+.screen{position:relative;aspect-ratio:16/10;background:var(--beam);border-radius:4px;box-shadow:0 0 80px rgba(255,236,190,.18);overflow:hidden;transition:opacity .35s}
+.screen img{width:100%;height:100%;object-fit:contain;background:#fff;display:block}
+.screen .ill{width:100%;height:100%;display:block}
+.screen.fade{opacity:.15}
+.beam{position:absolute;left:4%;bottom:clamp(52px,7vw,84px);width:55%;height:70%;background:linear-gradient(20deg,rgba(255,243,214,.0),rgba(255,243,214,.10));clip-path:polygon(0 100%,100% 0,100% 100%,8% 100%);pointer-events:none}
+#proj{position:absolute;left:0;bottom:0;width:clamp(120px,17vw,180px);background:none;border:0;padding:0;cursor:pointer}
+#proj svg{width:100%;height:auto;display:block}
+#proj:hover svg{transform:translateY(-2px)}
+.hint{position:absolute;left:clamp(130px,19vw,200px);bottom:14px;color:#9d9ca8;font-size:14px;margin:0}
+.dots{display:flex;gap:8px;margin-top:10px}
+.dots button{width:12px;height:12px;border-radius:50%;border:1px solid #6d6680;background:none;padding:0;cursor:pointer}
+.dots button.on{background:#fff3d6;border-color:#fff3d6}
+.nav2{display:flex;gap:10px;margin-top:16px}
+.nav2 button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #3a3446;background:var(--room2);color:#ecebef;font:15px Inter,sans-serif;cursor:pointer}
+@media(max-width:760px){#work .wrap{grid-template-columns:minmax(0,1fr)}.stage{order:-1}}
+</style>
+<section id="work" class="band"><div class="wrap">
+  <div class="meta">
+    <h2>work</h2>
+    <p class="n" id="num">project 1 of 4</p>
+    <p class="t" id="ptitle"></p>
+    <p class="d" id="pdesc"></p>
+    <div class="tags" id="ptags"></div>
+    <a class="gh" id="plink" href="#"></a>
+    <div class="dots" id="dots" aria-label="Choose a project"></div>
+    <div class="nav2"><button id="prev" type="button">← previous</button><button id="next" type="button">next →</button></div>
+  </div>
+  <div class="stage">
+    <div class="beam"></div>
+    <div class="screen" id="screen" aria-live="polite"></div>
+    <button id="proj" type="button" aria-label="Next project">
+      <svg viewBox="0 0 180 120">
+        <defs><linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3efe6"/><stop offset="1" stop-color="#cfc8b8"/></linearGradient>
+        <radialGradient id="lens" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#fffbe8"/><stop offset=".45" stop-color="#e9d9a8"/><stop offset="1" stop-color="#3b3429"/></radialGradient></defs>
+        <ellipse cx="86" cy="114" rx="80" ry="6" fill="#000" opacity=".45"/>
+        <rect x="14" y="34" width="132" height="74" rx="14" fill="url(#pb)"/>
+        <path d="M14 80 H146 V94 C146 102 140 108 132 108 H28 C20 108 14 102 14 94Z" fill="#000" opacity=".12"/>
+        <rect x="30" y="18" width="80" height="20" rx="8" fill="#e4ddcd"/>
+        <g stroke="#a79e8a" stroke-width="2.4" stroke-linecap="round">
+          <path d="M40 22v12M48 22v12M56 22v12M64 22v12M72 22v12M80 22v12M88 22v12M96 22v12"/>
+        </g>
+        <g fill="#b8af9b"><rect x="26" y="52" width="70" height="3" rx="1.5"/><rect x="26" y="60" width="70" height="3" rx="1.5"/><rect x="26" y="68" width="70" height="3" rx="1.5"/></g>
+        <circle cx="34" cy="92" r="5" fill="#8d8471"/><circle cx="50" cy="92" r="5" fill="#8d8471"/>
+        <rect x="140" y="50" width="22" height="34" rx="6" fill="#bdb5a3"/>
+        <circle cx="150" cy="67" r="21" fill="#2b2620"/><circle cx="150" cy="67" r="15" fill="url(#lens)"/>
+        <circle cx="145" cy="62" r="4" fill="#fff" opacity=".8"/>
+      </svg>
+    </button>
+    <p class="hint">click the projector for the next slide</p>
+  </div>
+</div></section>
+
+<style>
+#contact .wrap{max-width:760px}
+#contact p.big{font-size:clamp(22px,3vw,32px);line-height:1.45;margin:0}
+#contact .mono{font-family:"JetBrains Mono",monospace;font-size:.7em;background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:2px 8px;overflow-wrap:anywhere}
+#contact .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#contact .row a,#contact .row button{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font:15px Inter,sans-serif;cursor:pointer}
+#contact .row .pri{background:var(--acc);border-color:var(--acc);color:#fff}
+footer{padding:24px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+<section id="contact" class="band"><div class="wrap">
+<p class="big">want to build something <em class="s">reliable</em> together? email me at <span class="mono" id="mail">thodupunurianshulreddy1@gmail.com</span> or find me on <a href="https://github.com/thodupunurianshulreddy1">github</a>.</p>
+<div class="row">
+  <button class="pri" id="copy" type="button">Copy email</button>
+  <a href="https://github.com/thodupunurianshulreddy1">GitHub</a>
+  <a href="https://www.linkedin.com/in/anshulreddythodupunuri">LinkedIn</a>
+</div>
+</div></section>
+<footer><span>Anshul Reddy Thodupunuri · Paris</span><span>available from January 2027</span></footer>
+
+<script>
+{
+const P=[
+ {t:"vélib' paris pipeline",d:"Live bike-share data for 1,525 stations, ingested every 15 minutes into BigQuery and modelled in dbt as a star schema with three marts. 33 data tests and CI on every push.",tags:["Python","BigQuery","dbt","GitHub Actions"],url:"https://github.com/thodupunurianshulreddy1/velib-paris-pipeline",img:"velib.webp",alt:"Map of Paris bike-share stations coloured by how full they are"},
+ {t:"climate trends on spark",d:"Fifty years of French weather, 2 million observations, in a bronze, silver and gold Delta Lake. France warmed by +0.38 °C per decade; hot days nearly tripled.",tags:["PySpark","Delta Lake","Lakehouse","19 tests"],url:"https://github.com/thodupunurianshulreddy1/climate-trends-spark",img:"climate.webp",alt:"Chart of France's yearly temperature anomaly and hot days from 1975 to 2024"},
+ {t:"airbnb conversion funnel",d:"A SQL pipeline on DuckDB over a simulated listing funnel, benchmarked against 1,305 real Paris listings. Fees and a 2-night minimum, not price, were losing bookings.",tags:["SQL","DuckDB","A/B test","Python"],url:"https://github.com/thodupunurianshulreddy1/airbnb-conversion-analysis",svg:"airbnb"},
+ {t:"lesion localisation in brain MRI",d:"Research project at ISEP: 54,000 MRI slices with patient-level splits, a ResNet-18 trained on image-level labels only (test AUC 0.979) and Grad-CAM written from scratch.",tags:["PyTorch","Grad-CAM","research"],url:"",svg:"mri"}
+];
+const ill={
+ airbnb:`<svg class="ill" viewBox="0 0 640 400" role="img" aria-label="Conversion rose from 1.08% to 2.12% in the A/B test"><rect width="640" height="400" fill="#fffaf0"/><text x="40" y="60" font-family="Instrument Serif,serif" font-size="34" fill="#16161a">A/B test: conversion nearly doubled</text><text x="40" y="92" font-family="Inter,sans-serif" font-size="16" fill="#6b6b75">Bookings per 100 listing views (simulated funnel)</text><rect x="40" y="140" width="${1.08/2.4*520}" height="70" rx="6" fill="#c9c7d2"/><text x="${40+1.08/2.4*520+12}" y="183" font-family="Inter" font-size="22" fill="#16161a">1.08% control</text><rect x="40" y="240" width="${2.12/2.4*520}" height="70" rx="6" fill="#2f5bff"/><text x="${40+2.12/2.4*520+12}" y="283" font-family="Inter" font-size="22" fill="#16161a">2.12%</text><text x="40" y="350" font-family="Inter" font-size="16" fill="#6b6b75">Lower cleaning fee, all-in price upfront, 1-night stays allowed</text></svg>`,
+ mri:`<svg class="ill" viewBox="0 0 640 400" role="img" aria-label="Illustration of a brain scan slice with a highlighted region"><rect width="640" height="400" fill="#0d0d12"/><defs><radialGradient id="hm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd23f" stop-opacity=".95"/><stop offset=".5" stop-color="#ff5a36" stop-opacity=".6"/><stop offset="1" stop-color="#ff5a36" stop-opacity="0"/></radialGradient></defs><ellipse cx="320" cy="200" rx="130" ry="160" fill="#3a3a44"/><ellipse cx="320" cy="200" rx="112" ry="142" fill="#6d6d78"/><path d="M320 60 V340" stroke="#3a3a44" stroke-width="6"/><path d="M250 130 q30 20 0 40 q-30 20 0 40 M390 130 q-30 20 0 40 q30 20 0 40" stroke="#4d4d58" stroke-width="5" fill="none"/><circle cx="372" cy="170" r="58" fill="url(#hm)"/><text x="470" y="120" font-family="Inter" font-size="16" fill="#ecebef">Grad-CAM</text><text x="470" y="142" font-family="Inter" font-size="16" fill="#ecebef">highlight</text><path d="M466 132 L410 160" stroke="#ecebef" stroke-width="1.5"/><text x="40" y="370" font-family="Inter" font-size="14" fill="#9d9ca8">Illustration, not a real scan</text></svg>`
+};
+let i=0;
+const $=id=>document.getElementById(id), scr=$('screen');
+$('dots').innerHTML=P.map((p,k)=>`<button type="button" aria-label="Show ${p.t}"></button>`).join('');
+const dots=[...$('dots').children];
+function show(k){
+ i=(k+P.length)%P.length; const p=P[i];
+ scr.classList.add('fade');
+ setTimeout(()=>{
+  scr.innerHTML=p.img?`<img src="${p.img}" alt="${p.alt}">`:ill[p.svg];
+  $('num').textContent=`project ${i+1} of ${P.length}`;
+  $('ptitle').textContent=p.t; $('pdesc').textContent=p.d;
+  $('ptags').innerHTML=p.tags.map(t=>`<span>${t}</span>`).join('');
+  const a=$('plink'); if(p.url){a.href=p.url;a.textContent='view on GitHub →';a.style.display=''}else{a.style.display='none'}
+  dots.forEach((d,k)=>d.classList.toggle('on',k===i));
+  scr.classList.remove('fade');
+ },180);
+}
+$('proj').addEventListener('click',()=>show(i+1));
+$('next').addEventListener('click',()=>show(i+1));
+$('prev').addEventListener('click',()=>show(i-1));
+dots.forEach((d,k)=>d.addEventListener('click',()=>show(k)));
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
+show(0);
+
+/* reveal the intro word by word */
+const intro=$('intro');
+const walk=n=>{for(const c of [...n.childNodes]){if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const s=document.createElement('span');s.className='w';s.textContent=w;f.append(s)});c.replaceWith(f)}else if(c.classList&&c.classList.contains('chip')){c.classList.add('w')}else walk(c)}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){walk(intro);const ws=[...intro.querySelectorAll('.w')];ws.forEach((w,k)=>setTimeout(()=>w.classList.add('on'),300+k*45))}
+
+$('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText($('mail').textContent);e.target.textContent='Copied'}catch(_){e.target.textContent='Select the address to copy'}});
+}
+</script>
+</body>
+</html>
